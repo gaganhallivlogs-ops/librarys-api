@@ -16,7 +16,7 @@ Request Logging: Method/URL logging for debugging
 
 In-Memory Database: Users & books persistence across requests
 
-📁 Project Structure
+📁 Project Structure.
 
 product-api/
 ├── package.json         
